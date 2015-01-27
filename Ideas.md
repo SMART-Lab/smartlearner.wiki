@@ -1,3 +1,7 @@
+## Optimizer
+
+We can have different optimizer like, Adagrad, Adadelta, RMSProp, Adam. And all of them should be resumable and  provide the their command line arg parser, maybe.
+
 ## Task
 
 ## StoppingCriterion
